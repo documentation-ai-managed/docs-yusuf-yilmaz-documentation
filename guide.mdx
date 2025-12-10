@@ -1,0 +1,184 @@
+---
+title: In-Depth Tutorial Guides
+description: Detailed walkthroughs of key tutorials, providing step-by-step instructions and best practices for learners.
+---
+
+## Overview
+
+Dive into comprehensive tutorials designed to build your skills progressively. These guides cover core concepts, hands-on implementation, and advanced techniques. Follow along to master key topics through structured lessons and practical exercises.
+
+<Columns cols={3}>
+  <Card title="Core Concepts" icon="book-open" href="/docs/core-concepts">
+    Understand foundational principles with clear explanations and diagrams.
+  </Card>
+  <Card title="Implementation Guides" icon="code" href="/docs/guides">
+    Apply knowledge through detailed coding walkthroughs.
+  </Card>
+  <Card title="Best Practices" icon="check-circle" href="/docs/best-practices">
+    Learn optimization tips and common pitfalls to avoid.
+  </Card>
+</Columns>
+
+## Step-by-Step Implementation Guide
+
+Start with a practical tutorial: building a task management app using modern JavaScript. This guide walks you through setup, state management, and deployment.
+
+<Steps>
+  <Step title="Set Up Your Project" icon="download">
+    Create a new project directory and initialize it.
+
+    <CodeGroup tabs="npm,yarn">
+      ```bash
+      mkdir task-app && cd task-app
+      npm init -y
+      ```
+      ```bash
+      mkdir task-app && cd task-app
+      yarn init -y
+      ```
+    </CodeGroup>
+  </Step>
+
+  <Step title="Install Dependencies" icon="package">
+    Add React and state management libraries.
+
+    ```bash
+    npm install react react-dom zustand
+    ```
+  </Step>
+
+  <Step title="Build the Task Component" icon="code">
+    Create a reusable task list component.
+
+    ```jsx
+    import { useState } from 'react';
+    import { create } from 'zustand';
+
+    const useTaskStore = create((set) => ({
+      tasks: [],
+      addTask: (text) => set((state) => ({ tasks: [...state.tasks, { id: Date.now(), text, completed: false }] })),
+    }));
+
+    function TaskApp() {
+      const { tasks, addTask } = useTaskStore();
+      const [input, setInput] = useState('');
+
+      return (
+        <div>
+          <input value={input} onChange={(e) => setInput(e.target.value)} />
+          <button onClick={() => { addTask(input); setInput(''); }}>Add Task</button>
+          <ul>
+            {tasks.map((task) => (
+              <li key={task.id}>{task.text}</li>
+            ))}
+          </ul>
+        </div>
+      );
+    }
+    ```
+  </Step>
+
+  <Step title="Test and Deploy" icon="rocket">
+    Run locally and deploy to a static host like Vercel.
+
+    <Callout kind="tip">
+      Use `npm run dev` for local testing. Ensure your build script outputs to `dist/`.
+    </Callout>
+  </Step>
+</Steps>
+
+## Tutorial Variations by Experience Level
+
+Choose the right tutorial based on your skill level. Each includes code samples and quizzes.
+
+<Tabs>
+  <Tab title="Beginner" icon="user">
+    Focus on basics like variables and functions.
+
+    ```javascript
+    // Simple function example
+    function greet(name) {
+      return `Hello, ${name}!`;
+    }
+    console.log(greet('Learner'));
+    ```
+
+    <Callout kind="success">
+      Complete the interactive quiz at the end.
+    </Callout>
+  </Tab>
+
+  <Tab title="Intermediate" icon="cpu">
+    Explore async programming and APIs.
+
+    <CodeGroup tabs="Fetch,Axios">
+      ```javascript
+      fetch('https://api.example.com/tasks')
+        .then(res => res.json())
+        .then(data => console.log(data));
+      ```
+      ```javascript
+      import axios from 'axios';
+      axios.get('https://api.example.com/tasks')
+        .then(res => console.log(res.data));
+      ```
+    </CodeGroup>
+  </Tab>
+
+  <Tab title="Advanced" icon="zap">
+    Dive into performance optimization and patterns.
+
+    ```javascript
+    // Memoized component example
+    const MemoizedList = React.memo(({ items }) => (
+      <ul>{items.map(item => <li key={item.id}>{item.name}</li>)}</ul>
+    ));
+    ```
+  </Tab>
+</Tabs>
+
+## Tips for Effective Learning
+
+Maximize your progress with these strategies:
+
+- Practice daily for 30 minutes.
+- Build projects from each tutorial.
+- Review code with tools like ESLint.
+
+<Callout kind="info">
+  Track your progress using the built-in checklist feature in each guide.
+</Callout>
+
+## Hands-On Exercises
+
+<ExpandableGroup>
+  <Expandable title="Exercise 1: Extend the Task App" default-open="true">
+    Add delete and toggle-complete functionality to the task component. Use the store to persist changes.
+
+    ```javascript
+    // Add to store
+    deleteTask: (id) => set((state) => ({ tasks: state.tasks.filter(t => t.id !== id) })),
+    toggleTask: (id) => set((state) => ({
+      tasks: state.tasks.map(t => t.id === id ? { ...t, completed: !t.completed } : t)
+    })),
+    ```
+  </Expandable>
+
+  <Expandable title="Exercise 2: API Integration">
+    Fetch real tasks from `https://jsonplaceholder.typicode.com/todos` and display them.
+  </Expandable>
+</ExpandableGroup>
+
+## Learning Flow
+
+```mermaid
+graph TD
+    A[Start Tutorial] --> B[Read Core Concepts]
+    B --> C[Follow Steps]
+    C --> D[Complete Exercises]
+    D --> E[Build Project]
+    E --> F[Review Best Practices]
+    F --> A
+```
+
+These tutorials equip you with practical skills. Apply them immediately to solidify your understanding.

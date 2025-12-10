@@ -1,0 +1,112 @@
+---
+title: Changelog
+description: A record of updates and changes to the Yusuf Yilmaz documentation, highlighting new tutorials and improvements.
+---
+
+## Overview
+
+You can track all updates to the Yusuf Yilmaz documentation here. This changelog highlights new tutorials, improvements to existing content, bug fixes, and upcoming plans. Review recent releases to see what's new and how it benefits your learning journey.
+
+<Callout kind="info">
+  Check this page regularly or subscribe to notifications for the latest tutorial additions and documentation enhancements.
+</Callout>
+
+## Recent Updates
+
+<Update label="2024-10-20" description="v1.3.0" tags={["feature", "improvement"]}>
+  ## New Features
+
+  - Added interactive React tutorial with hooks and state management examples
+  - Introduced Node.js Express API development guide covering authentication and middleware
+
+  ## Improvements
+
+  - Enhanced TypeScript tutorial with real-world project walkthroughs
+  - Updated Docker containerization section with multi-stage builds
+
+  ## Bug Fixes
+
+  - Fixed broken code snippets in the Python Flask tutorial
+  - Corrected CSS Grid layout examples in frontend styling guide
+</Update>
+
+<Update label="2024-10-10" description="v1.2.0" tags={["feature", "bugfix"]}>
+  ## New Features
+
+  - Launched full-stack MERN tutorial series (MongoDB, Express, React, Node.js)
+  - Added GraphQL with Apollo Server guide for API development
+
+  ## Bug Fixes
+
+  - Resolved navigation issues in sidebar menu
+  - Fixed search functionality for tutorial index
+</Update>
+
+<Update label="2024-09-25" description="v1.1.0" tags={["feature", "improvement"]}>
+  ## New Features
+
+  - Introduced beginner JavaScript algorithms tutorial with LeetCode-style problems
+  - Added responsive design principles section with Tailwind CSS examples
+
+  ## Improvements
+
+  - Optimized image loading for better performance across tutorials
+  - Improved code highlighting with line focus on key examples
+</Update>
+
+## Quick Navigation to Recent Tutorials
+
+<Columns cols={3}>
+  <Card title="React Hooks" icon="code" href="/docs/tutorials/react-hooks">
+    Dive into modern React with useState, useEffect, and custom hooks.
+  </Card>
+  <Card title="Node.js APIs" icon="server" href="/docs/tutorials/node-express">
+    Build secure RESTful APIs with Express and JWT authentication.
+  </Card>
+  <Card title="MERN Stack" icon="layers" href="/docs/tutorials/mern-stack">
+    Complete full-stack app from database to deployment.
+  </Card>
+</Columns>
+
+## Stay Updated
+
+Follow these steps to keep your documentation experience current.
+
+<Steps>
+  <Step title="Subscribe" icon="bell">
+    Enable notifications on GitHub for release tags.
+  </Step>
+  <Step title="Check RSS" icon="rss">
+    Add the changelog RSS feed to your reader: `https://yusufyilmaz.com/docs/rss.xml`.
+  </Step>
+  <Step title="Contribute" icon="git-branch">
+    Fork the repo and submit pull requests for new tutorials.
+  </Step>
+</Steps>
+
+<CodeGroup tabs="Bash,Git">
+  ```bash
+  git clone https://github.com/yusufyilmaz/docs.git
+  cd docs
+  git pull origin main
+  ```
+  ```bash
+  git log --oneline -10 --grep="docs:.*tutorial"
+  ```
+</CodeGroup>
+
+## Future Plans
+
+<Expandable title="Upcoming Tutorials and Features" default-open="false">
+  Plan to add:
+  - Advanced Next.js with server components and App Router
+  - Rust programming basics for systems development
+  - Machine learning with TensorFlow.js tutorial
+  - Improved search with Algolia integration
+
+  These enhancements will expand your learning resources in emerging technologies.
+</Expandable>
+
+<Callout kind="tip">
+  Suggest new tutorial topics via GitHub issues. Your input shapes the documentation.
+</Callout>

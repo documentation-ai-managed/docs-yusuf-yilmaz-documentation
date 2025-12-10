@@ -1,0 +1,138 @@
+---
+title: Welcome to Yusuf Yilmaz Documentation
+description: An overview of the Yusuf Yilmaz tutorial series, including what you'll learn, the target audience, and how to navigate the documentation.
+---
+
+## Overview
+
+Welcome to the Yusuf Yilmaz Documentation, your comprehensive tutorial series on building modern full-stack web applications using React, Node.js, and PostgreSQL. You dive into hands-on projects that teach you to create scalable apps from scratch. By the end, you deploy a production-ready task management application with authentication, real-time updates, and a responsive UI.
+
+This series emphasizes practical skills over theory. You follow step-by-step guides with copy-paste code, troubleshooting tips, and best practices. Expect to spend 10-15 hours across 20+ lessons, building confidence in end-to-end development.
+
+<Columns cols={3}>
+  <Card title="Hands-On Projects" icon="code" href="/docs/projects">
+    Build real apps like a task manager and chat app.
+  </Card>
+  <Card title="Modern Stack" icon="layers" href="/docs/stack">
+    Master React 18, Node.js 20, PostgreSQL, and Tailwind CSS.
+  </Card>
+  <Card title="Deployment Ready" icon="rocket" href="/docs/deploy">
+    Learn Vercel, Docker, and CI/CD pipelines.
+  </Card>
+</Columns>
+
+## Target Audience and Prerequisites
+
+You target developers at all levels who want to level up their full-stack skills. Beginners gain foundational knowledge, while intermediates optimize performance and scale.
+
+<Callout kind="info">
+  No prior full-stack experience required, but familiarity with HTML, CSS, and JavaScript helps.
+</Callout>
+
+<Tabs>
+  <Tab title="Beginner" icon="user">
+    Start with basics. You need:
+    
+    | Requirement     | Details                  |
+    |-----------------|--------------------------|
+    | Node.js        | Version 18+             |
+    | Git            | Basic commands          |
+    | Code Editor    | VS Code recommended     |
+    
+    Follow the guided setup.
+  </Tab>
+  <Tab title="Intermediate" icon="user-check">
+    You bring JavaScript proficiency. Focus on:
+    - Advanced React hooks
+    - Database optimization
+    - Authentication with JWT
+  </Tab>
+</Tabs>
+
+## Quick Start
+
+Get running in minutes. Follow these steps to set up your development environment.
+
+<Steps>
+  <Step title="Install Dependencies" icon="download">
+    
+    <CodeGroup tabs="npm,yarn">
+    ```bash
+    npm install -g create-react-app
+    npm init -y
+    ```
+    ```bash
+    yarn global add create-react-app
+    yarn init -y
+    ```
+    </CodeGroup>
+  </Step>
+  
+  <Step title="Clone Repository" icon="git-branch">
+    ```bash
+    git clone https://github.com/yusufyilmaz/tutorial-series.git
+    cd tutorial-series
+    npm install
+    ```
+  </Step>
+  
+  <Step title="Run Development Server" icon="play">
+    ```bash
+    npm run dev
+    ```
+    
+    Open `http://localhost:3000` in your browser.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Use `npm run test` to verify your setup passes all unit tests.
+</Callout>
+
+## Documentation Navigation
+
+Navigate effortlessly with our structured sidebar.
+
+<ExpandableGroup>
+  <Expandable title="Core Sections" default-open="true">
+    
+    1. **Fundamentals**: JavaScript refreshers and setup.
+    2. **Frontend**: React components, state management.
+    3. **Backend**: Node.js APIs, Express routing.
+    4. **Database**: PostgreSQL queries, migrations.
+    5. **Deployment**: Production workflows.
+    
+    Each section includes quizzes and challenges.
+  </Expandable>
+  
+  <Expandable title="Reference Materials">
+    API docs, troubleshooting, and glossary.
+  </Expandable>
+</ExpandableGroup>
+
+```mermaid
+graph TD
+    A[Start Here] --> B[Fundamentals]
+    B --> C[Frontend]
+    C --> D[Backend]
+    D --> E[Database]
+    E --> F[Deploy]
+    F --> G[Complete!]
+```
+
+## Brand and Support
+
+The Yusuf Yilmaz Documentation uses brand color `#3B82F6` for all UI elements. Join our community for help.
+
+<Columns cols={2}>
+  <Card title="GitHub" icon="github" href="https://github.com/yusufyilmaz/docs" target="_blank">
+    Report issues and contribute.
+  </Card>
+  <Card title="Discord" icon="message-circle" href="https://discord.gg/yusufyilmaz" target="_blank">
+    Live support and discussions.
+  </Card>
+</Columns>
+
+<Callout kind="success">
+  Complete the series and earn a shareable certificate!
+</Callout>

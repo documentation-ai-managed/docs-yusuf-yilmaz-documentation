@@ -1,0 +1,138 @@
+---
+title: Frequently Asked Questions
+description: Answers to common queries about the Yusuf Yilmaz documentation and tutorials to help resolve doubts quickly.
+---
+
+## Access and Subscriptions
+
+You access all Yusuf Yilmaz Documentation content for free. No subscription required for core tutorials and guides.
+
+<Callout kind="info">
+  Premium tutorials unlock advanced projects and live Q&A sessions. Subscribe at `/premium` for exclusive access.
+</Callout>
+
+<ExpandableGroup>
+  <Expandable title="Is the documentation free?">
+    Yes, core documentation and beginner tutorials remain free forever. Premium content requires a monthly subscription starting at $9.
+  </Expandable>
+
+  <Expandable title="How do I subscribe to premium tutorials?">
+    Visit the `/premium` page, select your plan, and complete payment via Stripe. You receive instant access to all premium materials.
+  </Expandable>
+
+  <Expandable title="Can I cancel my subscription anytime?">
+    Yes, manage subscriptions in your account dashboard. Cancellations take effect at the end of the billing cycle with no refunds for partial months.
+  </Expandable>
+</ExpandableGroup>
+
+## Technical Setup Issues
+
+Resolve common setup problems with these steps. Prerequisites include Node.js `{>=18}` and npm.
+
+<Steps>
+  <Step title="Verify Node.js Installation" icon="download">
+    Check your version:
+
+    <CodeGroup tabs="Terminal,NPM">
+    ```bash
+    node --version
+    ```
+    ```bash
+    npm --version
+    ```
+    </CodeGroup>
+
+    Install Node.js from [nodejs.org](https://nodejs.org) if below v18.
+  </Step>
+
+  <Step title="Clear npm Cache" icon="settings">
+    Run these commands to fix package issues:
+
+    ```bash
+    npm cache clean --force
+    rm -rf node_modules package-lock.json
+    npm install
+    ```
+  </Step>
+
+  <Step title="Start the Tutorial Project" icon="rocket">
+    Clone the repo and run:
+
+    ```bash
+    git clone https://github.com/yusufyilmaz/tutorials.git
+    cd tutorials/my-project
+    npm run dev
+    ```
+  </Step>
+</Steps>
+
+<Tabs>
+  <Tab title="macOS" icon="apple">
+    Use Homebrew for Node.js:
+
+    ```bash
+    brew install node@18
+    brew link node@18
+    ```
+  </Tab>
+
+  <Tab title="Windows" icon="monitor">
+    Download the LTS installer from nodejs.org. Add to PATH during setup.
+  </Tab>
+
+  <Tab title="Linux" icon="terminal">
+    Use NodeSource repository:
+
+    ```bash
+    curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+    sudo apt-get install -y nodejs
+    ```
+  </Tab>
+</Tabs>
+
+## Content Clarification
+
+<Columns cols={2}>
+  <Card title="Beginner Tutorials" icon="book-open" href="#">
+    Cover HTML, CSS, JavaScript fundamentals with hands-on projects like building a responsive portfolio.
+  </Card>
+
+  <Card title="Advanced Guides" icon="code" href="#">
+    Dive into React hooks, Next.js optimization, and full-stack apps with Prisma and PostgreSQL.
+  </Card>
+
+  <Card title="API Integration" icon="zap" href="#">
+    Tutorials on REST and GraphQL with real-world examples using Stripe and Auth0.
+  </Card>
+
+  <Card title="Deployment" icon="cloud" href="#">
+    Deploy to Vercel, Netlify, and Railway with CI/CD pipelines.
+  </Card>
+</Columns>
+
+<Expandable title="What topics do beginner tutorials cover?">
+  Start with HTML5 semantics, CSS Flexbox/Grid, and vanilla JavaScript. Build a todo app and weather dashboard by week 2.
+</Expandable>
+
+## Support and Updates
+
+Contact support via Discord or email for personalized help.
+
+<Callout kind="tip">
+  Join the Discord server for real-time assistance from the community and Yusuf Yilmaz.
+</Callout>
+
+```mermaid
+graph LR
+    A[Issue Found] --> B{Ask Community?}
+    B -->|Yes| C[Discord Server]
+    B -->|No| D[Email Support]
+    C --> E[Resolved]
+    D --> E
+```
+
+Check for updates weekly. Subscribe to the RSS feed at `/rss.xml` or follow `@yusufyilmaz` on X.
+
+<Expandable title="How often does content update?">
+  New tutorials release bi-weekly. Existing guides receive updates quarterly based on user feedback and tech advancements.
+</Expandable>

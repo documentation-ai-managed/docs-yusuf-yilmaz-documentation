@@ -1,0 +1,147 @@
+---
+title: Getting Started with Tutorials
+description: A fast guide to begin your learning journey with Yusuf Yilmaz's tutorials, covering setup and first steps.
+---
+
+## Overview
+
+Get up and running with Yusuf Yilmaz's tutorials in minutes. These guides teach modern web development, from JavaScript fundamentals to full-stack projects. You need basic computer skills and an internet connection.
+
+<Columns cols={3}>
+  <Card title="Hands-On Projects" icon="code" href="#">
+    Build real apps like task trackers and APIs.
+  </Card>
+  <Card title="Step-by-Step Guidance" icon="book-open" href="#">
+    Follow clear instructions with code samples.
+  </Card>
+  <Card title="Free Resources" icon="gift" href="#">
+    All content available at no cost.
+  </Card>
+</Columns>
+
+## Prerequisites
+
+Install essential tools before starting. Choose your platform below.
+
+<Tabs>
+  <Tab title="macOS" icon="apple">
+    Install Node.js and Git using Homebrew.
+
+    <CodeGroup tabs="Homebrew,npx">
+```bash
+brew install node git
+```
+
+```bash
+npx @antfu/ni node git
+```
+    </CodeGroup>
+  </Tab>
+
+  <Tab title="Windows" icon="monitor">
+    Use Winget or download from official sites.
+
+    <CodeGroup tabs="Winget,Chocolatey">
+```bash
+winget install OpenJS.NodeJS Git.Git
+```
+
+```bash
+choco install nodejs git
+```
+    </CodeGroup>
+  </Tab>
+
+  <Tab title="Linux" icon="linux">
+    Use your package manager.
+
+    ```bash
+    sudo apt update
+    sudo apt install nodejs npm git
+    ```
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+Verify installations by running `node --version`, `npm --version`, and `git --version`. Expect versions like Node.js `v20.x` or higher.
+</Callout>
+
+## Complete Initial Setup
+
+Follow these steps to clone the tutorial repository and prepare your environment.
+
+<Steps>
+  <Step title="Clone Repository" icon="download">
+    Open your terminal and clone the repo.
+
+    ```bash
+    git clone https://github.com/yusufyilmaz/tutorials.git
+    cd tutorials
+    ```
+  </Step>
+
+  <Step title="Install Dependencies" icon="package">
+    Run npm install in the project root.
+
+    ```bash
+    npm install
+    ```
+  </Step>
+
+  <Step title="Start Development Server" icon="play">
+    Launch the local server.
+
+    ```bash
+    npm run dev
+    ```
+
+    Visit `http://localhost:3000` in your browser.
+  </Step>
+</Steps>
+
+## Access the First Tutorial
+
+Navigate to the `basics` folder in the cloned repo. Open `index.html` in your editor or browser. Follow the embedded instructions:
+
+1. Read the overview.
+2. Edit the JavaScript console examples.
+3. Test changes in the browser dev tools.
+
+<Callout kind="info">
+Use VS Code as your editor. Install extensions like "Live Server" for quick previews.
+</Callout>
+
+## Navigation Tips
+
+Master the docs structure quickly.
+
+<Columns cols={2}>
+  <Card title="Sidebar Menu" icon="menu" href="#">
+    Click sections to expand subsections.
+  </Card>
+  <Card title="Search Bar" icon="search" href="#">
+    Type keywords to find specific topics.
+  </Card>
+</Columns>
+
+## Common Beginner Pitfalls
+
+Avoid these mistakes to stay productive.
+
+<ExpandableGroup>
+  <Expandable title="Forgot to Install Node.js?" default-open="true">
+    Errors like `npm: command not found` mean Node.js is missing. Revisit prerequisites and restart your terminal.
+  </Expandable>
+
+  <Expandable title="Port Already in Use">
+    If `npm run dev` fails on port 3000, kill the process or use `npm run dev -- --port 3001`.
+  </Expandable>
+
+  <Expandable title="Git Authentication Issues">
+    Use personal access tokens instead of passwords. Generate one at GitHub settings.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="success">
+Complete! Dive into your first tutorial now. Expect to build a simple todo app in under 30 minutes.
+</Callout>
